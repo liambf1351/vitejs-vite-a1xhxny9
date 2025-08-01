@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery - ABC Fitness Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="logo">ABC Fitness Studio</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="custom.html">Trainer Zone</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Class Gallery</h1>
+    <div class="gallery-grid">
+      <div class="item">
+        <img src="https://via.placeholder.com/150" alt="Yoga Class">
+        <p>Yoga Class</p>
+        <button onclick="addToCart('Yoga Class')">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="https://via.placeholder.com/150" alt="HIIT Class">
+        <p>HIIT Class</p>
+        <button onclick="addToCart('HIIT Class')">Add to Cart</button>
+      </div>
+      <div class="item">
+        <img src="https://via.placeholder.com/150" alt="Strength Training">
+        <p>Strength Training</p>
+        <button onclick="addToCart('Strength Training')">Add to Cart</button>
+      </div>
+    </div>
+
+    <button onclick="viewCart()">View Cart</button>
+
+    <div id="cartModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeCart()">&times;</span>
+        <h2>Your Cart</h2>
+        <ul id="cartItems"></ul>
+        <button onclick="processOrder()">Process Order</button>
+        <button onclick="clearCart()">Clear Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ABC Fitness Studio</p>
+  </footer>
+</body>
+</html>
